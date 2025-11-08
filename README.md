@@ -1,0 +1,2 @@
+# AutomaticInvestmentTool_Season2
+投資の自動売買を行うツールの開発。Haiyama50とdiamondが主導して行う。
